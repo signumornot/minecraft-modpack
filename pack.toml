@@ -1,0 +1,13 @@
+name = "kavaler2026"
+author = "signumguilt"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "9a2f5b7d8042dfce4eb8b29e6507d6701d439d386976e2ef23072b4d8a66ef30"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.228"
