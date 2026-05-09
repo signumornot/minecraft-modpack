@@ -1,0 +1,13 @@
+name = "Kavaler 2026"
+author = "signumguilt"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2d89bdea8cc5744fbbae6b1daa369760d3081f7b4864fa00b33838d5b627b755"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.228"
